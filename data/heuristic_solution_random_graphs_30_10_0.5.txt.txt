@@ -1,0 +1,30 @@
+Graph 1: Independent Set: [0, 1, 4], Estimation: 7
+Graph 2: Independent Set: [0, 7, 8], Estimation: 7
+Graph 3: Independent Set: [4, 5, 6, 8], Estimation: 6
+Graph 4: Independent Set: [1, 3, 4, 6], Estimation: 6
+Graph 5: Independent Set: [0, 1, 4, 6, 8], Estimation: 5
+Graph 6: Independent Set: [1, 2, 7, 9], Estimation: 6
+Graph 7: Independent Set: [4, 5, 8], Estimation: 7
+Graph 8: Independent Set: [4, 5, 6], Estimation: 7
+Graph 9: Independent Set: [0, 1, 3, 6], Estimation: 6
+Graph 10: Independent Set: [0, 1, 4, 5], Estimation: 6
+Graph 11: Independent Set: [2, 6, 8], Estimation: 7
+Graph 12: Independent Set: [0, 5, 6, 8], Estimation: 6
+Graph 13: Independent Set: [5, 6, 7, 8], Estimation: 6
+Graph 14: Independent Set: [0, 5, 6, 7, 9], Estimation: 5
+Graph 15: Independent Set: [4, 5, 6, 9], Estimation: 6
+Graph 16: Independent Set: [2, 5, 7], Estimation: 7
+Graph 17: Independent Set: [1, 2, 5, 6], Estimation: 6
+Graph 18: Independent Set: [6, 8, 9], Estimation: 7
+Graph 19: Independent Set: [0, 2, 3, 7], Estimation: 6
+Graph 20: Independent Set: [0, 6, 8, 9], Estimation: 6
+Graph 21: Independent Set: [2, 8, 9], Estimation: 7
+Graph 22: Independent Set: [1, 2, 4, 5], Estimation: 6
+Graph 23: Independent Set: [0, 3, 5, 9], Estimation: 6
+Graph 24: Independent Set: [1, 3, 4, 5, 7], Estimation: 5
+Graph 25: Independent Set: [0, 1, 5], Estimation: 7
+Graph 26: Independent Set: [0, 1, 3], Estimation: 7
+Graph 27: Independent Set: [4, 5, 7], Estimation: 7
+Graph 28: Independent Set: [2, 5, 7], Estimation: 7
+Graph 29: Independent Set: [1, 3, 6], Estimation: 7
+Graph 30: Independent Set: [0, 4, 5], Estimation: 7

@@ -1,0 +1,10 @@
+Graph 1: Independent Set: [0, 1, 2, 3, 4], Estimation: 0
+Graph 2: Independent Set: [0, 1, 2, 3, 4], Estimation: 0
+Graph 3: Independent Set: [0, 1, 2, 3, 4], Estimation: 0
+Graph 4: Independent Set: [0, 1, 2, 3, 4], Estimation: 0
+Graph 5: Independent Set: [0, 1, 2, 3, 4], Estimation: 0
+Graph 6: Independent Set: [0, 1, 2, 3, 4], Estimation: 0
+Graph 7: Independent Set: [0, 1, 2, 3, 4], Estimation: 0
+Graph 8: Independent Set: [0, 1, 2, 3, 4], Estimation: 0
+Graph 9: Independent Set: [0, 1, 2, 3, 4], Estimation: 0
+Graph 10: Independent Set: [0, 1, 2, 3, 4], Estimation: 0
